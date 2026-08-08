@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Chemistry Lab Studio",
+  "description": "An interactive 3D/2D virtual chemistry laboratory for mixing elements, conducting chemical experiments, observing real-time reactions, pH levels, thermal changes, and AI-powered reaction predictions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
